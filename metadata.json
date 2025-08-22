@@ -1,0 +1,7 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "description": "Tether USD on TON blockchain (demo token)",
+  "decimals": 6,
+  "image": "https://i.ibb.co/TDdyyX2c/tether-crypto-currency-with-symbol-usdt-vector-42307390.jpg"
+}
